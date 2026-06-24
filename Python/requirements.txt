@@ -1,0 +1,15 @@
+scanpy>=1.9
+anndata
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+leidenalg
+igraph
+harmonypy
+scikit-learn
+statsmodels
+openpyxl
+squidpy
+scvi-tools

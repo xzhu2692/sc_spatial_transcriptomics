@@ -1,0 +1,30 @@
+# Example configuration file for single-cell and spatial transcriptomics analysis.
+# Edit paths and thresholds before running scripts.
+
+species: human
+
+scrna:
+  sample_sheet: metadata/sc_sample_sheet.csv
+  output_dir: results/R_scRNA
+  min_cells: 3
+  min_features: 200
+  max_features: 7500
+  max_percent_mt: 20
+  n_pcs: 30
+  resolution: 0.5
+
+spatial:
+  input_dir: data/spatial/Tumor_Visium_1
+  sample_id: Tumor_Visium_1
+  output_dir: results/R_spatial
+  min_features: 200
+  max_percent_mt: 25
+  n_pcs: 30
+  resolution: 0.6
+
+differential_expression:
+  group_column: group
+  ident_1: Case
+  ident_2: Control
+  min_pct: 0.10
+  logfc_threshold: 0.25
